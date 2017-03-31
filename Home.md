@@ -1,0 +1,11 @@
+Welcome to the GameDev wiki!
+
+We are modeling our game after Ori and the blind forest. 
+
+#Powerups
+1. Attack
+2. Wall climb
+3. double jump
+4. dash ability
+
+Short storyline
