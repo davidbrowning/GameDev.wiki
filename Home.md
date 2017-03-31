@@ -8,4 +8,4 @@ We are modeling our game after Ori and the blind forest.
 3. double jump
 4. dash ability
 
-Short storyline
+Short storyline about brother being kidnapped
