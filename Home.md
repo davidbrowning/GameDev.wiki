@@ -9,3 +9,6 @@ We are modeling our game after Ori and the blind forest.
 4. dash ability
 
 Short storyline about brother being kidnapped
+
+# Levels
+Have a draw level function that will take a level number, and player position as arguments
