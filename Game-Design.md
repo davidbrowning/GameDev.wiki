@@ -13,7 +13,7 @@
 * Save High Scores to the server
 
 ### Credits
-
+* Developed by Dave and Jeff
 
 ## Player
 * Position {x, y}
@@ -34,3 +34,9 @@
 * Dash: f
 
 ## Particle System
+### List of Possible Particles
+* Enemy Exploding
+* Player dying
+* Dash particles
+* Double jump particles
+* Attack particles
