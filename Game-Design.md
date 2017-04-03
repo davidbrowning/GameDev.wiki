@@ -1,4 +1,20 @@
 # GameModel
+## Menu
+### New Game
+
+
+### Multiplayer Game
+
+
+### Controls
+* Configured controls are saved in the local storage
+
+### High Scores
+* Save High Scores to the server
+
+### Credits
+
+
 ## Player
 * Position {x, y}
 * Ability Level {1: basic jump, 2: attack, 3: wall climb, 4: double jump, 5: dash}
@@ -16,3 +32,5 @@
 * Jump: space
 * Attack: mouse click
 * Dash: f
+
+## Particle System
